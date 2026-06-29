@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu de Navegação Fixo -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Meu Portfólio</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <!-- Botão para alternar tema (Claro/Escuro) -->
+            <button id="theme-toggle" class="btn-theme">🌙 Modo Escuro</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Sobre Mim -->
+        <section id="sobre" class="section-content">
+            <h2>Sobre Mim</h2>
+            <div class="profile-container">
+                <p>Olá! Seja bem-vindo ao meu portfólio. [PERSONALIZE: Fale um pouco sobre você, sua idade, de onde é e o que te motiva na tecnologia].</p>
+                <p>Meus principais hobbies incluem ler sobre tecnologia, praticar esportes e testar novos códigos no dia a dia.</p>
+            </div>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao" class="section-content">
+            <h2>Formação Acadêmica e Cursos</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Análise e Desenvolvimento de Sistemas</h3>
+                    <p><strong>Instituição:</strong> UNINTER</p>
+                    <p>Em andamento - Foco em desenvolvimento de software e tecnologias web.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Idioma: Inglês</h3>
+                    <p>Nível Intermediário / Avançado focado em leitura técnica.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio" class="section-content">
+            <h2>Meus Projetos</h2>
+            <div class="project-grid">
+                <!-- Projeto 1 -->
+                <div class="project-card">
+                    <h3>Projeto Mata-Mosquito</h3>
+                    <p>Jogo interativo criado para capturar elementos na tela utilizando lógica puramente em JavaScript.</p>
+                    <a href="https://github.com/" target="_blank" class="btn-link">Ver Repositório</a>
+                </div>
+                <!-- Projeto 2 -->
+                <div class="project-card">
+                    <h3>Página de Captura</h3>
+                    <p>Landing page responsiva estruturada puramente em HTML5 e CSS3.</p>
+                    <a href="https://github.com/" target="_blank" class="btn-link">Ver Repositório</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato com Formulário -->
+        <section id="contato" class="section-content">
+            <h2>Entre em Contato</h2>
+            <form id="contact-form" class="form-container">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seu-email@dominio.com">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+        </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por [Seu Nome Completo] para a Prática UNINTER.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
